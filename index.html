@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Emotional Swings — Emil Kapinos</title>
+<meta name="description" content="Emotional Swings, 2025. Acrylic on canvas, 50 × 50 cm, by Emil Kapinos. Inspired by The Old Castle from Mussorgsky's Pictures at an Exhibition.">
+<meta property="og:title" content="Emotional Swings — Emil Kapinos">
+<meta property="og:description" content="A painting inspired by Mussorgsky's The Old Castle.">
+<meta property="og:image" content="painting.jpg">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#142C78">
+<link rel="icon" href="detail.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Noto+Sans+Armenian:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;background:#2AABEE}
+body{font-family:Montserrat,'Noto Sans Armenian',sans-serif;color:#0B1620;-webkit-font-smoothing:antialiased}
+a{color:#142C78}
+img{display:block;max-width:100%;height:auto}
+.bg{position:fixed;inset:0;z-index:0;overflow:hidden;pointer-events:none}
+.bg img{position:absolute;left:-5%;top:-5%;width:110%;height:110%;max-width:none;object-fit:cover;filter:blur(6px) saturate(1.1)}
+.bg::after{content:"";position:absolute;inset:0;background:rgba(232,242,252,.2)}
+.page{position:relative;z-index:1}
+.wrap{max-width:720px;margin:0 auto;padding-left:24px;padding-right:24px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:13px;color:#0B2A40;padding:12px 0 20px}
+.langs{display:flex;border:1px solid #1B1A18}
+.langs button{min-width:44px;height:44px;padding:0 6px;border:0;background:transparent;color:#1B1A18;font:500 12px Montserrat,sans-serif;cursor:pointer}
+.langs button[aria-pressed="true"]{background:#1B1A18;color:#F4F1EA}
+.hero{padding-bottom:32px}
+.hero img{width:100%;aspect-ratio:1/1;object-fit:cover;box-shadow:0 1px 2px rgba(27,26,24,.18),0 18px 40px -18px rgba(27,26,24,.45)}
+h1{margin:36px 0 0;font-size:38px;line-height:1.05;font-weight:500;letter-spacing:-.01em}
+.statement{background:rgba(20,44,120,.86);color:#F4F1EA}
+.statement .wrap{padding-top:64px;padding-bottom:72px}
+.label{font-size:13px;color:#B9C3E6}
+.statement p{margin:24px 0 0;font-size:22px;line-height:1.45;font-weight:400}
+.wall{margin-top:40px;padding-top:20px;border-top:1px solid #3A529A;display:flex;justify-content:space-between;align-items:stretch;gap:16px}
+.wall-text{min-width:0;display:flex;flex-direction:column;justify-content:space-between;font-size:13px;line-height:1.5;color:#B9C3E6}
+.wall-text i{font-size:14px;font-weight:500;color:#F4F1EA}
+.wall img{flex:none;width:168px;height:168px;object-fit:cover;box-shadow:0 12px 28px -14px rgba(0,0,0,.6)}
+.person{padding-top:56px;padding-bottom:48px;border-top:1px solid rgba(11,22,32,.25)}
+.person .tag{font-size:14px;color:#F4F1EA;text-shadow:0 1px 6px rgba(11,22,32,.45)}
+.row{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);align-items:start;gap:16px;margin-top:16px}
+.row img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;box-shadow:0 1px 2px rgba(11,22,32,.2),0 18px 40px -18px rgba(11,22,32,.5)}
+.row .txt{min-width:0;overflow-wrap:break-word;color:#fff;text-shadow:0 1px 8px rgba(11,22,32,.5)}
+.row h2{margin:0;font-size:28px;line-height:1.12;font-weight:600}
+.row p{margin:14px 0 0;font-size:18px;line-height:1.5}
+.row.flip{grid-template-columns:minmax(0,3fr) minmax(0,2fr)}
+.row.flip img{grid-column:2;grid-row:1;object-position:55% 0%}
+.row.flip .txt{grid-column:1;grid-row:1}
+.tag.right{text-align:right}
+.contact{margin-top:32px;font-size:13px;line-height:1.8;color:#0B2A40}
+.insta{display:flex;align-items:center;justify-content:center;gap:10px;min-height:52px;margin:12px 0 24px;border:1px solid #1B1A18;border-radius:14px;color:#1B1A18;text-decoration:none;font-size:14px}
+.insta:hover{background:rgba(255,255,255,.25)}
+.copy{font-size:13px;color:#0B2A40;padding-bottom:24px}
+.bar{position:sticky;bottom:0;z-index:6;max-width:720px;margin:0 auto;padding:0 16px calc(16px + env(safe-area-inset-bottom))}
+.bar-inner{display:flex;align-items:center;gap:14px;min-height:52px;border-radius:14px;font-size:13px}
+.bar .hint{justify-content:center;gap:10px;padding:8px 12px;background:rgba(240,246,252,.88);border:1px solid #0B1620;color:#1B1A18;font-size:14px;text-align:center}
+.bar .player{background:#1B1A18;color:#F4F1EA;padding:0 6px 0 16px;box-shadow:0 8px 24px -12px rgba(0,0,0,.5)}
+.player .meta{flex:1;min-width:0}
+.player .name{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.track{height:2px;background:#4A463F;margin-top:8px}
+.track div{width:0;height:2px;background:#F4F1EA}
+.player button{width:44px;height:44px;border:0;background:transparent;color:#F4F1EA;cursor:pointer;display:flex;align-items:center;justify-content:center}
+[hidden]{display:none!important}
+html[lang="ru"] h1{font-size:32px}
+html[lang="hy"] h1{font-size:32px}
+html[lang="ru"] .statement p{font-size:21px}
+html[lang="hy"] .statement p{font-size:19px;line-height:1.55}
+@keyframes rise{from{opacity:0;transform:translateY(32px)}to{opacity:1;transform:none}}
+@keyframes settle{from{opacity:0;transform:scale(1.04)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:no-preference){
+.in-img{animation:settle 1.6s cubic-bezier(.2,.7,.2,1) both}
+.in-txt{animation:rise 1.2s .5s cubic-bezier(.2,.7,.2,1) both}
+@supports (animation-timeline:view()){
+.rv{animation:rise linear both;animation-timeline:view();animation-range:entry 0% entry 100%}
+.rv-soft{animation:settle linear both;animation-timeline:view();animation-range:entry 0% entry 90%}
+}}
+</style>
+</head>
+<body>
+<div class="bg" aria-hidden="true"><img src="painting.jpg" alt=""></div>
+<audio id="music" src="old-castle.m4a" preload="auto"></audio>
+
+<div class="page">
+<header class="wrap hero">
+<div class="top">
+<span data-t="artist">Emil Kapinos</span>
+<div class="langs" role="group" data-t-label="langLabel" aria-label="Language">
+<button type="button" data-lang="en" aria-pressed="true" aria-label="English">EN</button>
+<button type="button" data-lang="ru" aria-pressed="false" aria-label="Русский">RU</button>
+<button type="button" data-lang="hy" aria-pressed="false" aria-label="Հայերեն">HY</button>
+</div>
+</div>
+<img class="in-img" src="painting.jpg" data-t-alt="altPainting" alt="" width="1206" height="1185">
+<h1 class="in-txt" data-t="title">Emotional Swings</h1>
+</header>
+
+<main>
+<section class="statement">
+<div class="wrap">
+<div class="label rv" data-t="statementLabel">Statement</div>
+<p class="rv" data-t="statement"></p>
+<div class="wall rv">
+<div class="wall-text">
+<div><i data-t="title">Emotional Swings</i>, <span data-t="year">2025</span></div>
+<div data-t="medium"></div>
+<div data-t="size"></div>
+</div>
+<img src="detail.jpg" data-t-alt="altDetail" alt="" loading="lazy" width="1206" height="1182">
+</div>
+</div>
+</section>
+
+<section class="wrap person">
+<div class="tag rv" data-t="inspLabel">Inspiration</div>
+<div class="row">
+<img class="rv-soft" src="mussorgsky-1870.jpg" data-t-alt="composerAlt" alt="" loading="lazy" width="459" height="603">
+<div class="txt rv">
+<h2 data-t="composer">Modest Mussorgsky</h2>
+<p data-t="inspText"></p>
+</div>
+</div>
+</section>
+</main>
+
+<footer class="wrap person">
+<div class="tag right rv" data-t="aboutLabel">About the artist</div>
+<div class="row flip">
+<img class="rv-soft" src="emil-solo.jpg" data-t-alt="aboutAlt" alt="" loading="lazy">
+<div class="txt rv">
+<h2 data-t="artist">Emil Kapinos</h2>
+<p data-t="aboutText"></p>
+</div>
+</div>
+<div class="contact rv" data-t="enquiries">Enquiries about this work</div>
+<a class="insta rv" href="https://www.instagram.com/p/DHx6q88tTyv/" target="_blank" rel="noopener">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1B1A18" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="0.9" fill="#1B1A18" stroke="none"/></svg>
+Instagram
+</a>
+<div class="copy" data-t="copyright"></div>
+</footer>
+
+<div class="bar">
+<div class="bar-inner hint" id="hint" aria-hidden="true">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1B1A18" stroke-width="1.6" style="flex:none"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M16.5 8.5a5 5 0 0 1 0 7"/></svg>
+<span data-t="tap">Tap anywhere to enter — sound on</span>
+</div>
+<div class="bar-inner player" id="player" hidden>
+<div class="meta">
+<div class="name" data-t="nowPlaying">II. The Old Castle · orch. Ravel</div>
+<div class="track"><div id="progress"></div></div>
+</div>
+<button type="button" id="toggle" aria-label="Pause The Old Castle">
+<svg id="icon-pause" width="16" height="16" viewBox="0 0 24 24" fill="#F4F1EA" aria-hidden="true"><rect x="6" y="5" width="4" height="14"/><rect x="14" y="5" width="4" height="14"/></svg>
+<svg id="icon-play" width="16" height="16" viewBox="0 0 24 24" fill="#F4F1EA" aria-hidden="true" hidden><path d="M7 5l12 7-12 7z"/></svg>
+</button>
+</div>
+</div>
+</div>
+
+<script>
+const T = {
+  en: {
+    langLabel: 'Language', artist: 'Emil Kapinos', title: 'Emotional Swings',
+    year: '2025', medium: 'Acrylic on canvas', size: '50 × 50 cm',
+    altPainting: 'Painted head in profile against deep blue: a hollow black eye, a monocle over a patch of sky, a blue bar across the mouth.',
+    tap: 'Tap anywhere to enter — sound on',
+    nowPlaying: 'II. The Old Castle · orch. Ravel', play: 'Play The Old Castle', pause: 'Pause The Old Castle',
+    statementLabel: 'Statement',
+    statement: 'A person is torn between illusion and reality, until all strength fades. Yet this endless running inevitably hits a wall, leaving them alone with the empty silence.',
+    altDetail: 'Detail of the face: the black eye with a run of red beneath it, the monocle, and the blue bar painted over the mouth.',
+    inspLabel: 'Inspiration', composer: 'Modest Mussorgsky', composerAlt: 'Modest Mussorgsky, 1870',
+    inspText: 'Emotional Swings was inspired by The Old Castle, from Mussorgsky’s Pictures at an Exhibition (1874).',
+    aboutLabel: 'About the artist', aboutAlt: 'Emil Kapinos playing the cello on stage against a blue-lit wall.',
+    aboutText: 'Emil Kapinos is a cellist of the National Philharmonic Orchestra. Painting is where Emil looks for what music gives on stage: a feeling that words cannot hold.',
+    enquiries: 'Enquiries about this work', copyright: '© 2025 Emil Kapinos. Photographs of the painting by the artist.'
+  },
+  ru: {
+    langLabel: 'Язык', artist: 'Эмиль Капинос', title: 'Эмоциональные качели',
+    year: '2025', medium: 'Холст, акрил', size: '50 × 50 см',
+    altPainting: 'Голова в профиль на глубоком синем фоне: пустой чёрный глаз, монокль над клочком неба, синяя полоса поперёк рта.',
+    tap: 'Коснитесь экрана, чтобы войти — со звуком',
+    nowPlaying: 'II. Старый замок · оркестровка Равеля', play: 'Включить «Старый замок»', pause: 'Пауза',
+    statementLabel: 'О работе',
+    statement: 'Человек мечется между иллюзиями и реальностью, пока не выбьется из сил. Но этот бег неизбежно упирается в стену, оставляя один на один с пустой тишиной.',
+    altDetail: 'Деталь лица: чёрный глаз с красной линией под ним, монокль и синяя полоса поверх рта.',
+    inspLabel: 'Вдохновение', composer: 'Модест Мусоргский', composerAlt: 'Модест Мусоргский, 1870',
+    inspText: '«Эмоциональные качели» вдохновлены «Старым замком» из цикла Мусоргского «Картинки с выставки» (1874).',
+    aboutLabel: 'Об авторе', aboutAlt: 'Эмиль Капинос играет на виолончели на сцене на фоне синей подсвеченной стены.',
+    aboutText: 'Эмиль Капинос — виолончелист Национального филармонического оркестра. В живописи Эмиль ищет то же, что дарит музыка на сцене: чувство, которое не вмещается в слова.',
+    enquiries: 'Вопросы о работе', copyright: '© 2025 Эмиль Капинос. Фотографии картины — автора.'
+  },
+  hy: {
+    langLabel: 'Լեզու', artist: 'Էմիլ Կապինոս', title: 'Հուզական ճոճանակ',
+    year: '2025', medium: 'Կտավ, ակրիլ', size: '50 × 50 սմ',
+    altPainting: 'Պրոֆիլով գլուխ մուգ կապույտ ֆոնի վրա. դատարկ սև աչք, մոնոկլ՝ երկնքի մի կտորի վրա, կապույտ շերտ՝ բերանի վրայով։',
+    tap: 'Հպեք ցանկացած տեղ՝ մտնելու համար — ձայնով',
+    nowPlaying: 'II. Հին դղյակ · Ռավելի գործիքավորում', play: 'Միացնել «Հին դղյակը»', pause: 'Դադար',
+    statementLabel: 'Մտահղացում',
+    statement: 'Մարդը տատանվում է պատրանքների և իրականության միջև՝ մինչև ուժասպառ լինելը։ Բայց այդ վազքն անխուսափելիորեն բախվում է պատին՝ թողնելով մենակ դատարկ լռության հետ։',
+    altDetail: 'Դեմքի դետալ. սև աչքը՝ տակից կարմիր գծով, մոնոկլը և բերանի վրայով քսված կապույտ շերտը։',
+    inspLabel: 'Ներշնչանք', composer: 'Մոդեստ Մուսորգսկի', composerAlt: 'Մոդեստ Մուսորգսկի, 1870',
+    inspText: '«Հուզական ճոճանակը» ներշնչված է Մուսորգսկու «Նկարներ ցուցահանդեսից» շարքի «Հին դղյակով» (1874)։',
+    aboutLabel: 'Հեղինակի մասին', aboutAlt: 'Էմիլ Կապինոսը նվագում է թավջութակ բեմում՝ կապույտ լուսավորված պատի ֆոնին։',
+    aboutText: 'Էմիլ Կապինոսը Ազգային ֆիլհարմոնիկ նվագախմբի թավջութակահար է։ Նկարչության մեջ Էմիլը փնտրում է այն, ինչ երաժշտությունն է տալիս բեմում՝ զգացում, որ չի տեղավորվում բառերի մեջ։',
+    enquiries: 'Կտավի վերաբերյալ հարցերի համար', copyright: '© 2025 Էմիլ Կապինոս։ Կտավի լուսանկարները՝ հեղինակի։'
+  }
+};
+
+let lang = 'en';
+const audio = document.getElementById('music');
+const hint = document.getElementById('hint');
+const player = document.getElementById('player');
+const toggle = document.getElementById('toggle');
+const progress = document.getElementById('progress');
+const iconPlay = document.getElementById('icon-play');
+const iconPause = document.getElementById('icon-pause');
+
+function setLang(l) {
+  lang = l;
+  const t = T[l];
+  document.documentElement.lang = l;
+  document.querySelectorAll('[data-t]').forEach(el => { el.textContent = t[el.dataset.t]; });
+  document.querySelectorAll('[data-t-alt]').forEach(el => { el.alt = t[el.dataset.tAlt]; });
+  document.querySelectorAll('[data-t-label]').forEach(el => { el.setAttribute('aria-label', t[el.dataset.tLabel]); });
+  document.querySelectorAll('[data-lang]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.lang === l)));
+  updateButton();
+  try { localStorage.setItem('lang', l); } catch (e) {}
+}
+
+function updateButton() {
+  const playing = !audio.paused && !audio.ended;
+  iconPause.hidden = !playing;
+  iconPlay.hidden = playing;
+  toggle.setAttribute('aria-label', playing ? T[lang].pause : T[lang].play);
+}
+
+document.querySelectorAll('[data-lang]').forEach(b => b.addEventListener('click', e => { e.stopPropagation(); setLang(b.dataset.lang); }));
+
+let entered = false;
+function enter() {
+  if (entered) return;
+  entered = true;
+  hint.hidden = true;
+  player.hidden = false;
+  audio.currentTime = 0;
+  const p = audio.play();
+  if (p && p.catch) p.catch(updateButton);
+}
+document.addEventListener('pointerdown', e => { if (!e.target.closest('[data-lang], #toggle')) enter(); }, { capture: true });
+document.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') enter(); });
+
+toggle.addEventListener('click', () => {
+  if (audio.paused || audio.ended) { if (audio.ended) audio.currentTime = 0; audio.play(); }
+  else audio.pause();
+});
+['play', 'pause', 'ended'].forEach(ev => audio.addEventListener(ev, updateButton));
+audio.addEventListener('timeupdate', () => {
+  if (audio.duration) progress.style.width = (audio.currentTime / audio.duration * 100) + '%';
+});
+
+let saved = 'en';
+try { saved = localStorage.getItem('lang') || 'en'; } catch (e) {}
+setLang(T[saved] ? saved : 'en');
+</script>
+</body>
+</html>
